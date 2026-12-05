@@ -1,0 +1,11 @@
+@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(assets/fonts/alexandria-400-arabic-4e3ff0cf.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(assets/fonts/alexandria-400-latin-a2f5341c.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(assets/fonts/alexandria-600-arabic-cb5f8fee.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(assets/fonts/alexandria-600-latin-4ea9f789.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Alexandria;font-weight:700;font-display:swap;src:url(assets/fonts/alexandria-700-arabic-ad0dc743.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Alexandria;font-weight:700;font-display:swap;src:url(assets/fonts/alexandria-700-latin-025c3d9e.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(assets/fonts/manrope-400-latin-5296100b.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(assets/fonts/manrope-500-latin-119dbdff.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(assets/fonts/manrope-600-latin-c3ddfb1b.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(assets/fonts/manrope-700-latin-d7c94b4e.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(assets/fonts/manrope-800-latin-40a9e3a1.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
